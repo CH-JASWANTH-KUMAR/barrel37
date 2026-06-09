@@ -59,7 +59,7 @@ export default function AmbienceSection({ language }: AmbienceSectionProps) {
           <p className="text-xs md:text-sm text-neutral-400 font-sans max-w-md leading-relaxed text-center">
             {language === 'pl'
               ? 'W każdym rogu Barrel 37 znajdziesz rzemiosło, intymne oświetlenie i historię wypaloną w drewnie.'
-              : 'Warm torch light, rustic brick walls, and custom room notes of aged cedar wood. Explore the rooms of our Kazimierz crypt.'}
+              : 'Warm torch light, rustic brick walls, and custom room notes of aged cedar wood.'}
           </p>
         </div>
 
@@ -83,7 +83,7 @@ export default function AmbienceSection({ language }: AmbienceSectionProps) {
                     <img 
                       src={sec.img} 
                       alt={sec.title} 
-                      className="w-full h-full object-cover scale-100 group-hover:scale-105 transition-transform duration-[1500ms] grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100"
+                      className="w-full h-full object-cover scale-100 group-hover:scale-105 transition-transform duration-[1500ms] opacity-80 group-hover:opacity-100"
                       referrerPolicy="no-referrer"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
